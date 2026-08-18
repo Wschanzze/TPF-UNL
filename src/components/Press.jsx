@@ -1,6 +1,7 @@
+'use client';
+
 import React, { useState } from 'react';
-import { Newspaper, ExternalLink, Play, Radio, Filter } from 'lucide-react';
-import laVozLogo from '../assets/lavoz.png';
+import { Newspaper, ExternalLink, Play, Radio } from 'lucide-react';
 
 export default function Press() {
   const [filter, setFilter] = useState('all');
@@ -22,7 +23,7 @@ export default function Press() {
       outlet: 'Radio Villa María',
       date: '13 mar 2026',
       title: 'Martín Comba: "Cada hectárea es un aprendizaje y una trazabilidad de datos"',
-      desc: 'Entrevista al director agronómico de Kairoo sobre precisión, trazabilidad y el futuro de la aplicación con drones en el campo argentino.',
+      desc: 'Entrevista al director agronómico sobre precisión, trazabilidad y el futuro de la aplicación con drones en el campo argentino.',
       link: 'https://radiovillamaria.com.ar/nota/186316/martin-comba-cada-hectarea-es-un-aprendizaje-y-una-trazabilidad-de-datos',
       sourceName: 'LV28 · AM 930',
     },
@@ -32,7 +33,7 @@ export default function Press() {
       outlet: 'Ruta 9 Noticias',
       date: '20 feb 2026',
       title: 'De Pozo del Molle al campo argentino: la agtech que usa drones para revolucionar la agricultura',
-      desc: 'El camino de Kairoo desde el interior cordobés hasta convertirse en referente de la agricultura de precisión con drones.',
+      desc: 'El camino tecnológico desde el interior entrerriano/cordobés hasta convertirse en referente de la teledetección.',
       link: 'https://ruta9noticias.com/2026/02/20/de-pozo-del-molle-al-campo-argentino-la-agtech-que-usa-drones-para-revolucionar-la-agricultura/',
       sourceName: 'Ruta 9 Noticias',
     },
@@ -40,10 +41,10 @@ export default function Press() {
       id: 4,
       type: 'destacado',
       outlet: 'La Voz del Interior',
-      outletLogo: laVozLogo,
+      outletLogo: '/assets/lavoz.png',
       date: '16 feb 2026',
-      title: 'La agtech cordobesa que usa drones para hacer más eficiente la agricultura',
-      desc: 'Nacida en Pozo del Molle, apuesta a optimizar los costos de las aplicaciones agrícolas y garantizar trazabilidad digital.',
+      title: 'La agtech que usa drones para hacer más eficiente la producción y cuidar el monte',
+      desc: 'Optimizando costos de producción ganadera y garantizando el cumplimiento estricto de normas ambientales.',
       link: 'https://www.lavoz.com.ar/negocios/la-agtech-cordobesa-que-usa-drones-para-hacer-mas-eficiente-la-agricultura/',
       sourceName: 'Pablo Moragues · La Voz del Interior',
       featured: true,
@@ -53,8 +54,8 @@ export default function Press() {
       type: 'nota',
       outlet: 'Next from Argentina · Cancillería',
       date: '16 ene 2026',
-      title: 'Kairoo ingresa al Portfolio oficial Next from Argentina',
-      desc: 'Desde el interior productivo al reconocimiento nacional: Kairoo forma parte del portfolio de empresas tecnológicas argentinas de Cancillería.',
+      title: 'Reconocimiento en Portfolio oficial Next from Argentina',
+      desc: 'Portfolio de empresas y proyectos tecnológicos argentinos reconocidos a nivel internacional.',
       link: 'https://cancilleria.gob.ar/es/nuevas-tecnologias/next-from-argentina/kairoo',
       sourceName: 'Ministerio de Relaciones Exteriores',
     },
@@ -64,7 +65,7 @@ export default function Press() {
       outlet: 'FM Fénix 100.3',
       date: '9 oct 2025',
       title: 'Café de Ideas — FM Fénix 100.3',
-      desc: 'Kairoo en la radio alternativa de la zona norte del Gran Buenos Aires, compartiendo la visión de la agrointeligencia con drones.',
+      desc: 'Compartiendo la visión de la teledetección y la inteligencia artificial para la gestión del territorio.',
       link: 'https://www.youtube.com/live/GHCbVJxnGes',
       sourceName: 'FM Fénix 100.3 · Martínez',
     },
@@ -73,8 +74,8 @@ export default function Press() {
       type: 'video',
       outlet: 'Agrofy News',
       date: '7 oct 2025',
-      title: 'La Posta en vivo: ¿Y la soja? Espacio y agro — BPAs para la agricultura',
-      desc: 'Kairoo presente en el programa de Agrofy News, hablando sobre buenas prácticas agrícolas y el rol de los drones en la agricultura moderna.',
+      title: 'La Posta en vivo: Teledetección y BPAs para la producción sustentable',
+      desc: 'Buenas prácticas ambientales y el rol de los drones y sensores multiespectrales en la agricultura moderna.',
       link: 'https://www.youtube.com/live/4iq9fgCx3PM',
       sourceName: 'Agrofy News · YouTube',
     },

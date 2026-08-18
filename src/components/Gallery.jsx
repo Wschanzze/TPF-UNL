@@ -1,26 +1,19 @@
+'use client';
+
 import React, { useState, useEffect } from 'react';
 import { Camera, ChevronLeft, ChevronRight, Maximize2, X } from 'lucide-react';
-import campo1 from '../assets/campo1.jpg';
-import campo2 from '../assets/campo2.jpg';
-import campo3 from '../assets/campo3.jpg';
-import campo4 from '../assets/campo4.jpg';
-import campo5 from '../assets/campo5.jpg';
-import campo6 from '../assets/campo6.jpg';
-import campo7 from '../assets/campo7.jpg';
-import campo8 from '../assets/campo8.jpg';
-import campo9 from '../assets/campo9.jpg';
 
 export default function Gallery() {
   const images = [
-    { src: campo1, caption: 'Operación de pulverización con dron en maíz' },
-    { src: campo2, caption: 'Mapeo y diagnóstico de canopia en soja' },
-    { src: campo3, caption: 'Equipo Kairoo preparando insumos a campo' },
-    { src: campo4, caption: 'Vuelo de precisión centimétrica en lote extensivo' },
-    { src: campo5, caption: 'Recorrida y calibración de boquillas atomizadoras' },
-    { src: campo6, caption: 'Vista aérea de lote tratado sin pisoteo' },
-    { src: campo7, caption: 'Control de malezas en presiembra' },
-    { src: campo8, caption: 'Operaciones en atardecer en zona núcleo' },
-    { src: campo9, caption: 'Trazabilidad y datos integrados post-vuelo' },
+    { src: '/assets/campo1.jpg', caption: 'Operación de monitoreo con dron en pastizales de Entre Ríos' },
+    { src: '/assets/campo2.jpg', caption: 'Diagnóstico multitemporal y densidad de aromito en canopia' },
+    { src: '/assets/campo3.jpg', caption: 'Equipo técnico en relevamiento de monte nativo' },
+    { src: '/assets/campo4.jpg', caption: 'Vuelo de precisión georreferenciado en potrero ganadero' },
+    { src: '/assets/campo5.jpg', caption: 'Inspección de campo y calibración de sensores fotogramétricos' },
+    { src: '/assets/campo6.jpg', caption: 'Vista aérea de parches de arbustivas e inserción OTBN' },
+    { src: '/assets/campo7.jpg', caption: 'Identificación de renuevos de Vachellia caven en estrato arbustivo' },
+    { src: '/assets/campo8.jpg', caption: 'Operación multitemporal en atardecer en el Espinal' },
+    { src: '/assets/campo9.jpg', caption: 'Procesamiento de datos GIS y cruce vectorial final' },
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -49,13 +42,13 @@ export default function Gallery() {
         <div className="text-center mb-12">
           <div className="font-['Barlow_Condensed'] font-semibold text-sm tracking-[3px] uppercase text-[#e6ff2a] mb-2 flex items-center justify-center gap-2">
             <Camera className="w-4 h-4 text-[#e6ff2a]" />
-            EN EL CAMPO
+            REGISTRO DE CAMPO
           </div>
           <h2 className="font-['Barlow_Condensed'] font-black text-4xl sm:text-6xl uppercase tracking-tight">
-            KAIROO <span className="text-[#e6ff2a]">EN ACCIÓN</span>
+            TELEDETECCIÓN <span className="text-[#e6ff2a]">EN ACCIÓN</span>
           </h2>
           <p className="text-[#898a8e] max-w-xl mx-auto mt-2 text-base">
-            Imágenes reales de nuestras operaciones de precisión en lotes de Córdoba y zona núcleo.
+            Imágenes reales de relevamientos aéreos y procesamiento espacial en potreros del Espinal entrerriano.
           </p>
         </div>
 
@@ -74,7 +67,7 @@ export default function Gallery() {
                 {images[currentIndex].caption}
               </div>
               <div className="text-xs text-[#898a8e] font-mono">
-                Foto {currentIndex + 1} de {images.length}
+                Imagen {currentIndex + 1} de {images.length}
               </div>
             </div>
 

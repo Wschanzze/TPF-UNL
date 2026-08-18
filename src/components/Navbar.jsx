@@ -1,6 +1,7 @@
+'use client';
+
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ShieldCheck, Github, ArrowRight, TreePine } from 'lucide-react';
-import logoImg from '../assets/logo.png';
+import { Menu, X, Github, ArrowRight, TreePine } from 'lucide-react';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);

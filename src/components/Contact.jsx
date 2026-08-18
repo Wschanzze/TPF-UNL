@@ -1,5 +1,7 @@
+'use client';
+
 import React, { useState } from 'react';
-import { Mail, Github, BookOpen, GraduationCap, Send, CheckCircle, AlertTriangle, FileText } from 'lucide-react';
+import { Mail, Github, GraduationCap, Send, CheckCircle, AlertTriangle, FileText } from 'lucide-react';
 
 export default function Contact() {
   const [formData, setFormData] = useState({

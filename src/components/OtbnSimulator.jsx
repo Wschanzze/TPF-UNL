@@ -1,5 +1,7 @@
+'use client';
+
 import React, { useState } from 'react';
-import { Calculator, ShieldCheck, AlertTriangle, TreePine, Sparkles, Scale, CheckCircle } from 'lucide-react';
+import { Calculator, Sparkles } from 'lucide-react';
 
 export default function OtbnSimulator() {
   const [hectares, setHectares] = useState(300);

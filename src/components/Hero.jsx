@@ -1,6 +1,5 @@
 import React from 'react';
-import { ArrowRight, ChevronDown, Cpu, ShieldCheck, TreePine, MapPin, GraduationCap } from 'lucide-react';
-import droneImg from '../assets/drone.png';
+import { ArrowRight, ChevronDown, Cpu, TreePine, GraduationCap } from 'lucide-react';
 
 export default function Hero() {
   return (
@@ -104,7 +103,7 @@ export default function Hero() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#08282d] via-transparent to-transparent z-10 opacity-70 pointer-events-none" />
 
             <img
-              src={droneImg}
+              src="/assets/drone.png"
               alt="Dron de monitoreo de leñosas en monte nativo del Espinal"
               className="w-full h-full object-cover object-center contrast-[1.08] saturate-[1.1] transition-transform duration-700 group-hover:scale-105"
             />
