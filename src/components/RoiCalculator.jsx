@@ -21,7 +21,7 @@ export default function RoiCalculator() {
   const moneySavedUSD = Math.round(yieldTonsSaved * selectedCrop.pricePerTon);
 
   const whatsappMessage = encodeURIComponent(
-    `Hola Kairoo! Utilicé la calculadora web. Tengo un lote de ${hectares} ha de ${selectedCrop.name}. Quisiera solicitar presupuesto estimado.`
+    `Hola! Utilicé la calculadora web. Tengo un lote de ${hectares} ha de ${selectedCrop.name}. Quisiera solicitar presupuesto estimado.`
   );
 
   return (
@@ -36,7 +36,7 @@ export default function RoiCalculator() {
             CALCULADORA DE <span className="text-[#e6ff2a]">AHORRO E IMPACTO</span>
           </h2>
           <p className="text-[#898a8e] max-w-xl mx-auto mt-2 text-base">
-            Descubrí cuántos litros de agua y cuánto dinero podés recuperar en tu campo al eliminar el pisoteo y optimizar aplicaciones con Kairoo.
+            Descubrí cuántos litros de agua y cuánto dinero podés recuperar en tu campo al eliminar el pisoteo y optimizar aplicaciones.
           </p>
         </div>
 

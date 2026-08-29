@@ -13,7 +13,7 @@ export default function Press() {
       outlet: 'Innovar y Emprender CBA',
       date: '2 abr 2026',
       title: 'Mentorías del Triple F: acompañamiento estratégico para startups cordobesas',
-      desc: 'Kairoo como parte del programa de coinversión Triple F del Gobierno de Córdoba, repensando estrategias y avanzando con mayor claridad.',
+      desc: 'Proyecto como parte del programa de coinversión Triple F del Gobierno de Córdoba, repensando estrategias y avanzando con mayor claridad.',
       link: 'https://innovaryemprendercba.com.ar/mentorias-del-triple-f-acompanamiento-estrategico-para-startups-cordobesas/',
       sourceName: 'Agencia Córdoba Innovar y Emprender',
     },

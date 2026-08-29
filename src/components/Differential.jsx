@@ -21,7 +21,7 @@ export default function Differential() {
             AGROINTELIGENCIA DE VANGUARDIA
           </div>
           <h2 className="font-['Barlow_Condensed'] font-black text-4xl sm:text-6xl uppercase tracking-tight mb-6">
-            POR QUÉ ELEGIR <span className="text-[#e6ff2a]">KAIROO</span>
+            POR QUÉ ELEGIR <span className="text-[#e6ff2a]">NUESTRO SISTEMA</span>
           </h2>
           <p className="text-[#898a8e] text-base leading-relaxed mb-8">
             Transformamos la protección de cultivos mediante tecnología aérea autónoma de máxima resolución,

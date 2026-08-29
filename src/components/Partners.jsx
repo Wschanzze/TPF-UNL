@@ -22,7 +22,7 @@ export default function Partners() {
           NOS <span className="text-[#e6ff2a]">ACOMPAÑAN</span>
         </h2>
         <p className="text-[#898a8e] max-w-xl mx-auto text-base mb-12">
-          Empresas e instituciones líderes que confían y trabajan junto a Kairoo AgTech.
+          Empresas e instituciones líderes que confían y apoyan este proyecto.
         </p>
 
         <div className="flex flex-wrap justify-center items-center gap-6 sm:gap-10">

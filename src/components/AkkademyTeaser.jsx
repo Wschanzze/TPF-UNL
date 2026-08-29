@@ -32,7 +32,7 @@ export default function AkkademyTeaser() {
 
         {/* Subtitle */}
         <p className="font-['Onest'] text-base sm:text-lg text-[#b2c8cc] max-w-2xl mx-auto mb-8 leading-relaxed">
-          Dos días intensivos con teoría avanzada y vuelo real a campo, certificación oficial de la UNNOBA. La academia de entrenamiento de Kairoo.
+          Dos días intensivos con teoría avanzada y vuelo real a campo, certificación oficial de la UNNOBA. Academia de entrenamiento técnico.
         </p>
 
         {/* Chips Grid */}
@@ -72,7 +72,7 @@ export default function AkkademyTeaser() {
         {/* CTA Buttons */}
         <div className="flex flex-wrap justify-center gap-4">
           <a
-            href="https://www.kairooagtech.com/akkademy.html"
+            href="#contacto"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-[#2fd4ce] text-[#08282d] font-['Schibsted_Grotesk'] font-bold text-base px-8 py-3.5 rounded-xl hover:bg-[#d6f7f5] hover:-translate-y-0.5 transition-all duration-200 flex items-center gap-2 shadow-lg shadow-[#2fd4ce]/20"
