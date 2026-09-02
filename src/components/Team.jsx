@@ -1,13 +1,10 @@
 import React from 'react';
-import { GraduationCap, BookOpen, Award, Users, Github, Calendar } from 'lucide-react';
-import augustoImg from '../assets/augusto.png';
-import martinImg from '../assets/martin.png';
-import jeremiasImg from '../assets/jeremias.png';
+import { GraduationCap, BookOpen, Award, Github } from 'lucide-react';
 
 export default function Team() {
   const academicInfo = {
     university: 'Universidad Nacional del Litoral (UNL)',
-    degree: 'Licenciatura en Administración Agraria',
+    degree: 'Tecnicatura en Administración Agropecuaria - UNL',
     projectType: 'Trabajo Final de Carrera (TFC)',
     date: '2026',
     repo: 'https://github.com/Wschanzze/TPF-UNL',
@@ -16,15 +13,15 @@ export default function Team() {
   const members = [
     {
       name: 'Grupo de Investigación & Desarrollo TFC',
-      role: 'Licenciatura en Administración Agraria',
+      role: 'Tecnicatura en Administración Agropecuaria',
       bio: 'Desarrollo de la metodología de teledetección multitemporal, procesamiento IA con YOLO y análisis espacial GIS con Geopandas.',
-      img: augustoImg,
+      img: '/assets/augusto.png',
     },
     {
       name: 'Cátedra & Dirección Académica',
       role: 'Supervisión de TFC - UNL',
-      bio: 'Evaluación y seguimiento metodológico en administración agraria, normativa ambiental y manejo ganadero del Espinal.',
-      img: martinImg,
+      bio: 'Evaluación y seguimiento metodológico en administración agropecuaria, normativa ambiental y manejo ganadero del Espinal.',
+      img: '/assets/martin.png',
     },
   ];
 
@@ -40,7 +37,7 @@ export default function Team() {
             EQUIPO & <span className="text-[#e6ff2a]">CÁTEDRA UNL</span>
           </h2>
           <p className="text-[#898a8e] max-w-xl mx-auto mt-2 text-base">
-            Trabajo Final de Carrera (TFC) — Licenciatura en Administración Agraria.
+            Trabajo Final de Carrera (TFC) — Tecnicatura en Administración Agropecuaria (UNL).
           </p>
         </div>
 

@@ -2,7 +2,7 @@ import os
 from reportlab.lib.pagesizes import letter
 from reportlab.lib import colors
 from reportlab.platypus import (
-    SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, HRFlowable, KeepTogether
+    SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, HRFlowable
 )
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.enums import TA_CENTER, TA_LEFT, TA_JUSTIFY
@@ -10,7 +10,7 @@ from reportlab.lib.enums import TA_CENTER, TA_LEFT, TA_JUSTIFY
 def build_pdf():
     pdf_filename = "c:/Users/JoshuaGonzalez/Desktop/backup/Documents/Joshua/Proyectos/TPF/Respuesta_2_Investigacion_y_Validacion_de_Mercado.pdf"
     
-    # Page setup - A4 / Letter with 36pt (0.5in) margins for optimal 1.5 - 2 page layout
+    # Page setup - A4 / Letter with 36pt (0.5in) margins
     doc = SimpleDocTemplate(
         pdf_filename,
         pagesize=letter,
@@ -28,39 +28,8 @@ def build_pdf():
     COLOR_DARK = colors.HexColor("#1A252C")
     COLOR_MUTED = colors.HexColor("#556B72")
     COLOR_BG_LIGHT = colors.HexColor("#F2F6F7")
-    COLOR_ACCENT = colors.HexColor("#2E7D32")
 
     # Custom Styles
-    style_header = ParagraphStyle(
-        'HeaderBanner',
-        parent=styles['Normal'],
-        fontName='Helvetica-Bold',
-        fontSize=8.5,
-        textColor=COLOR_BROWN,
-        alignment=TA_LEFT,
-        spaceAfter=4
-    )
-
-    style_title = ParagraphStyle(
-        'DocTitle',
-        parent=styles['Normal'],
-        fontName='Helvetica-Bold',
-        fontSize=18,
-        leading=22,
-        textColor=COLOR_TEAL,
-        spaceAfter=4
-    )
-
-    style_subtitle = ParagraphStyle(
-        'DocSubTitle',
-        parent=styles['Normal'],
-        fontName='Helvetica-Oblique',
-        fontSize=10.5,
-        leading=14,
-        textColor=COLOR_MUTED,
-        spaceAfter=10
-    )
-
     style_h2 = ParagraphStyle(
         'SectionH2',
         parent=styles['Normal'],
@@ -68,7 +37,7 @@ def build_pdf():
         fontSize=13,
         leading=16,
         textColor=COLOR_TEAL,
-        spaceBefore=10,
+        spaceBefore=8,
         spaceAfter=5
     )
 
@@ -137,13 +106,7 @@ def build_pdf():
 
     elements = []
 
-    # 1. Header Banner & Title
-    elements.append(Paragraph("UNIVERSIDAD NACIONAL DEL LITORAL — LICENCIATURA EN ADMINISTRACIÓN AGRARIA", style_header))
-    elements.append(Paragraph("2. Investigación y Validación de Mercado", style_title))
-    elements.append(Paragraph("Segmentación de clientes, diagnóstico competitivo y validación empírica en el Espinal entrerriano", style_subtitle))
-    elements.append(HRFlowable(width="100%", thickness=1.5, color=COLOR_BROWN, spaceAfter=10))
-
-    # 2. Segmento de Mercado
+    # 1. Segmento de Mercado
     elements.append(Paragraph("2.1. Segmento de Mercado y Cliente Objetivo", style_h2))
     
     p1 = ("El segmento de mercado objetivo está constituido por <b>productores y administradores de explotaciones ganaderas extensivas</b> "
@@ -169,7 +132,7 @@ def build_pdf():
 
     elements.append(Spacer(1, 6))
 
-    # 3. Análisis de Competencia
+    # 2. Análisis de Competencia
     elements.append(Paragraph("2.2. Análisis de Competencia Directa e Indirecta", style_h2))
 
     p3 = ("<b>A. Competencia Directa:</b> Prestadores de servicios agtech y operadores de drones agrícolas regionales. "
@@ -256,7 +219,7 @@ def build_pdf():
     elements.append(t)
     elements.append(Spacer(1, 10))
 
-    # 4. Validación Empírica
+    # 3. Validación Empírica
     elements.append(Paragraph("2.3. Validación Empírica de la Propuesta", style_h2))
 
     p5 = ("Las entrevistas en profundidad realizadas a productores ganaderos del norte de Entre Ríos confirmaron que la "
@@ -271,11 +234,11 @@ def build_pdf():
 
     elements.append(Spacer(1, 10))
     elements.append(HRFlowable(width="100%", thickness=0.5, color=COLOR_MUTED, spaceAfter=6))
-    elements.append(Paragraph("Documento generado para el Trabajo Final de Carrera (TFC) — Licenciatura en Administración Agraria (UNL)", ParagraphStyle('FooterNote', parent=styles['Normal'], fontName='Helvetica-Oblique', fontSize=8, textColor=COLOR_MUTED, alignment=TA_CENTER)))
+    elements.append(Paragraph("Trabajo Final de Carrera (TFC) — Tecnicatura en Administración Agropecuaria - UNL", ParagraphStyle('FooterNote', parent=styles['Normal'], fontName='Helvetica-Oblique', fontSize=8, textColor=COLOR_MUTED, alignment=TA_CENTER)))
 
     # Build PDF
     doc.build(elements)
-    print("PDF generado exitosamente en:", pdf_filename)
+    print("PDF actualizado exitosamente en:", pdf_filename)
 
 if __name__ == "__main__":
     build_pdf()

@@ -18,7 +18,7 @@ export default function Hero() {
           <div className="inline-flex items-center gap-2 mb-6 px-3.5 py-1.5 rounded-full border border-[#2fd4ce]/40 bg-[#2fd4ce]/10">
             <GraduationCap className="w-4 h-4 text-[#2fd4ce]" />
             <span className="font-['Schibsted_Grotesk'] font-bold text-xs tracking-wider uppercase text-[#2fd4ce]">
-              TFC Licenciatura en Administración Agraria · UNL
+              TFC Tecnicatura en Administración Agropecuaria · UNL
             </span>
           </div>
 

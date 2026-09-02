@@ -3,7 +3,7 @@ import './globals.css';
 export const metadata = {
   title: 'TFC UNL | Detección de Leñosas y Ley de Bosques con Drones e IA',
   description:
-    'Del monte a la decisión: teledetección + IA + marco legal para el manejo ganadero en el Espinal entrerriano (Feliciano, Federal, La Paz). Trabajo Final de Carrera - Licenciatura en Administración Agraria (UNL).',
+    'Del monte a la decisión: teledetección + IA + marco legal para el manejo ganadero en el Espinal entrerriano (Feliciano, Federal, La Paz). Trabajo Final de Carrera - Tecnicatura en Administración Agropecuaria - UNL.',
   icons: {
     icon: '/assets/logo.png',
   },
