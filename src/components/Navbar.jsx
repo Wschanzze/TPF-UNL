@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Github, ArrowRight, TreePine } from 'lucide-react';
+import { Menu, X, Satellite, ArrowRight, TreePine } from 'lucide-react';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -17,12 +17,12 @@ export default function Navbar() {
 
   const navLinks = [
     { name: 'El Problema', href: '#problema' },
-    { name: 'Metodología & IA', href: '#metodologia' },
-    { name: 'Simulador OTBN', href: '#simulador' },
-    { name: 'Tecnologías', href: '#tecnologias' },
+    { name: 'Visor Satelital', href: '#mapa-satelital' },
+    { name: 'Proceso', href: '#metodologia' },
+    { name: 'Simulador', href: '#simulador' },
+    { name: 'Finanzas', href: '#finanzas' },
     { name: 'Marco Legal', href: '#marco-legal' },
-    { name: 'Región', href: '#region' },
-    { name: 'Equipo UNL', href: '#equipo' },
+    { name: 'Galería', href: '#galeria' },
   ];
 
   return (
@@ -35,27 +35,27 @@ export default function Navbar() {
         }`}
       >
         {/* Brand Logo */}
-        <a href="#" className="flex items-center gap-3 group">
+        <a href="#hero" className="flex items-center gap-3 group shrink-0">
           <div className="p-2 bg-[#e6ff2a]/10 rounded-xl border border-[#e6ff2a]/30 group-hover:bg-[#e6ff2a] transition-colors">
             <TreePine className="w-5 h-5 text-[#e6ff2a] group-hover:text-[#08282d] transition-colors" />
           </div>
           <div>
             <div className="font-['Barlow_Condensed'] font-black text-xl uppercase tracking-wider text-[#f7f6f1] group-hover:text-[#e6ff2a] transition-colors leading-none">
-              TFC UNL <span className="text-[#e6ff2a]">AGTECH</span>
+              AERO<span className="text-[#e6ff2a]">MONTE</span>
             </div>
-            <div className="text-[10px] text-[#898a8e] uppercase font-mono tracking-widest mt-0.5">
-              Teledetección & IA · Espinal Entrerriano
+            <div className="text-[10px] text-[#9cb0b3] uppercase font-mono tracking-widest mt-0.5">
+              TFC FCA · UNL · Espinal Entrerriano
             </div>
           </div>
         </a>
 
         {/* Desktop Navigation */}
-        <ul className="hidden lg:flex items-center gap-5 list-none">
+        <ul className="hidden xl:flex items-center gap-4 list-none">
           {navLinks.map((link) => (
             <li key={link.name}>
               <a
                 href={link.href}
-                className="font-['Barlow_Condensed'] font-semibold text-sm xl:text-base tracking-[1.5px] uppercase text-[#898a8e] hover:text-[#e6ff2a] transition-colors duration-200"
+                className="font-['Barlow_Condensed'] font-semibold text-sm tracking-[1.3px] uppercase text-[#9cb0b3] hover:text-[#e6ff2a] transition-colors duration-200"
               >
                 {link.name}
               </a>
@@ -63,23 +63,21 @@ export default function Navbar() {
           ))}
         </ul>
 
-        {/* GitHub Repository CTA */}
-        <div className="hidden md:flex items-center gap-3">
+        {/* Satellite Map CTA */}
+        <div className="hidden md:flex items-center gap-3 shrink-0">
           <a
-            href="https://github.com/Wschanzze/TPF-UNL"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="bg-[#e6ff2a] text-[#08282d] font-['Barlow_Condensed'] font-extrabold text-sm xl:text-base tracking-[1.5px] uppercase px-4 py-2 rounded transition-all duration-200 hover:bg-[#f7f6f1] hover:-translate-y-0.5 shadow-md shadow-[#e6ff2a]/10 flex items-center gap-2"
+            href="#mapa-satelital"
+            className="bg-[#e6ff2a] text-[#08282d] font-['Barlow_Condensed'] font-extrabold text-sm tracking-[1.5px] uppercase px-4 py-2 rounded transition-all duration-200 hover:bg-[#f7f6f1] hover:-translate-y-0.5 shadow-md shadow-[#e6ff2a]/10 flex items-center gap-2"
           >
-            <Github className="w-4 h-4" />
-            <span>Ver Repositorio</span>
+            <Satellite className="w-4 h-4" />
+            <span>Mapa Satelital</span>
           </a>
         </div>
 
         {/* Mobile Hamburger Button */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="lg:hidden p-2 text-[#f7f6f1] hover:text-[#e6ff2a] focus:outline-none"
+          className="xl:hidden p-2 text-[#f7f6f1] hover:text-[#e6ff2a] focus:outline-none"
           aria-label="Menú de navegación"
         >
           {mobileMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
@@ -88,7 +86,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="fixed inset-x-0 top-[60px] z-40 bg-[#0d3a41] border-b border-[#e6ff2a]/20 p-6 flex flex-col gap-4 shadow-2xl lg:hidden animate-in slide-in-from-top duration-300">
+        <div className="fixed inset-x-0 top-[60px] z-40 bg-[#0d3a41] border-b border-[#e6ff2a]/20 p-6 flex flex-col gap-3 shadow-2xl xl:hidden">
           {navLinks.map((link) => (
             <a
               key={link.name}
@@ -100,16 +98,6 @@ export default function Navbar() {
               <ArrowRight className="w-4 h-4 text-[#e6ff2a]" />
             </a>
           ))}
-          <a
-            href="https://github.com/Wschanzze/TPF-UNL"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => setMobileMenuOpen(false)}
-            className="mt-2 bg-[#e6ff2a] text-[#08282d] font-['Barlow_Condensed'] font-extrabold text-center text-base tracking-[1.5px] uppercase py-3 rounded flex items-center justify-center gap-2"
-          >
-            <Github className="w-5 h-5" />
-            GitHub Repositorio TPF UNL
-          </a>
         </div>
       )}
     </>

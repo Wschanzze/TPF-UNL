@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, ChevronDown, Cpu, TreePine, GraduationCap } from 'lucide-react';
+import { ArrowRight, ChevronDown, Cpu, TreePine, GraduationCap, Satellite } from 'lucide-react';
 
 export default function Hero() {
   return (
@@ -18,110 +18,123 @@ export default function Hero() {
           <div className="inline-flex items-center gap-2 mb-6 px-3.5 py-1.5 rounded-full border border-[#2fd4ce]/40 bg-[#2fd4ce]/10">
             <GraduationCap className="w-4 h-4 text-[#2fd4ce]" />
             <span className="font-['Schibsted_Grotesk'] font-bold text-xs tracking-wider uppercase text-[#2fd4ce]">
-              TFC Licenciatura en Administración Agraria · UNL
+              TFC · Tecnicatura en Administración de Empresas Agropecuarias · FCA UNL
             </span>
           </div>
 
           {/* Subheader */}
           <div className="font-['Barlow_Condensed'] font-semibold text-sm sm:text-base tracking-[3px] uppercase text-[#e6ff2a] mb-3 flex items-center gap-2">
             <Cpu className="w-4 h-4 text-[#e6ff2a]" />
-            TELEDETECCIÓN + INTELIGENCIA ARTIFICIAL + MARCO LEGAL AMBIENTAL
+            AEROMONTE · DRONES + INTELIGENCIA ARTIFICIAL + CRUCE LEGAL OTBN
           </div>
 
           {/* Main Title */}
           <h1 className="font-['Barlow_Condensed'] font-black text-4xl sm:text-6xl xl:text-7xl uppercase leading-[0.93] tracking-tight mb-6 text-[#f7f6f1]">
-            DETECCIÓN DE REBROTE DE <br />
+            MONITOREO Y CONTROL DE <br />
             <span className="text-[#e6ff2a] relative inline-block drop-shadow-[0_0_25px_rgba(230,255,42,0.3)]">
-              LEÑOSAS (AROMITO)
-            </span> <br />
-            Y LEY DE BOSQUES
+              RENOVALES (ESPINILLO)
+            </span>{' '}
+            <br />
+            CON DRONES E IA
           </h1>
 
           {/* Subtitle Tagline */}
-          <p className="text-base sm:text-xl text-[#898a8e] font-light leading-relaxed max-w-2xl mb-8 italic">
-            "Del monte a la decisión: teledetección + IA + marco legal para el manejo ganadero en el Espinal entrerriano."
+          <p className="text-base sm:text-xl text-[#c2d1d4] font-light leading-relaxed max-w-2xl mb-4">
+            Servicio de precisión para la ganadería extensiva de <strong className="text-[#f7f6f1]">Federal y La Paz (Entre Ríos)</strong>:
+            mapeo con DJI Mavic 3M, detección de <em className="text-[#e6ff2a]">Vachellia caven</em> con YOLO, cruce
+            referencial con el OTBN (Ley 10.284) y aplicación focalizada con KING 100.
+          </p>
+
+          <p className="text-xs sm:text-sm text-[#9cb0b3] font-mono mb-8">
+            Autores: Santiago Taha, Valentín Gottig, Joshua González · Prof. guía: Mariela Analía Maina · 2026
           </p>
 
           {/* Action Buttons */}
           <div className="flex flex-wrap gap-4 mb-10 w-full sm:w-auto">
             <a
-              href="#metodologia"
+              href="#mapa-satelital"
               className="w-full sm:w-auto bg-[#e6ff2a] text-[#08282d] font-['Barlow_Condensed'] font-extrabold text-base tracking-[1.5px] uppercase px-8 py-3.5 rounded transition-all duration-200 hover:bg-white hover:-translate-y-0.5 shadow-lg shadow-[#e6ff2a]/15 flex items-center justify-center gap-2"
             >
-              <span>Ver Metodología & Pipeline</span>
+              <Satellite className="w-5 h-5" />
+              <span>Explorar Visor Satelital</span>
               <ArrowRight className="w-5 h-5" />
             </a>
 
             <a
               href="#simulador"
-              className="w-full sm:w-auto bg-transparent border-1.5 border-[#f7f6f1]/20 text-[#f7f6f1] font-['Barlow_Condensed'] font-bold text-base tracking-[1.5px] uppercase px-8 py-3.5 rounded transition-all duration-200 hover:border-[#e6ff2a] hover:text-[#e6ff2a] flex items-center justify-center"
+              className="w-full sm:w-auto bg-transparent border-[1.5px] border-[#f7f6f1]/25 text-[#f7f6f1] font-['Barlow_Condensed'] font-bold text-base tracking-[1.5px] uppercase px-8 py-3.5 rounded transition-all duration-200 hover:border-[#e6ff2a] hover:text-[#e6ff2a] flex items-center justify-center"
             >
-              Simulador OTBN
+              Simulador OTBN & Retorno
             </a>
           </div>
 
-          {/* Metrics Grid */}
+          {/* Metrics Grid — 100% Real TFC Data */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-6 border-t border-[#e6ff2a]/10 w-full">
             <div>
               <div className="font-['Barlow_Condensed'] font-black text-3xl sm:text-4xl text-[#e6ff2a]">
-                2 Fechas
+                USD 26/ha
               </div>
-              <div className="text-xs uppercase tracking-wider text-[#898a8e] mt-1">
-                Vuelo Multitemporal
-              </div>
-            </div>
-            <div>
-              <div className="font-['Barlow_Condensed'] font-black text-3xl sm:text-4xl text-[#e6ff2a]">
-                YOLO IA
-              </div>
-              <div className="text-xs uppercase tracking-wider text-[#898a8e] mt-1">
-                Detección de Objetos
+              <div className="text-xs uppercase tracking-wider text-[#9cb0b3] mt-1">
+                Servicio Completo (USD 6 mapeo)
               </div>
             </div>
             <div>
               <div className="font-['Barlow_Condensed'] font-black text-3xl sm:text-4xl text-[#e6ff2a]">
-                100% OTBN
+                1,9× – 3,8×
               </div>
-              <div className="text-xs uppercase tracking-wider text-[#898a8e] mt-1">
-                Cruce Ley 10.284/26.331
+              <div className="text-xs uppercase tracking-wider text-[#9cb0b3] mt-1">
+                Relación Beneficio / Costo Año 1
               </div>
             </div>
             <div>
               <div className="font-['Barlow_Condensed'] font-black text-3xl sm:text-4xl text-[#e6ff2a]">
-                Espinal
+                553 ha/mes
               </div>
-              <div className="text-xs uppercase tracking-wider text-[#898a8e] mt-1">
-                Norte de Entre Ríos
+              <div className="text-xs uppercase tracking-wider text-[#9cb0b3] mt-1">
+                Punto de Equilibrio Operativo
+              </div>
+            </div>
+            <div>
+              <div className="font-['Barlow_Condensed'] font-black text-3xl sm:text-4xl text-[#e6ff2a]">
+                ~1.300
+              </div>
+              <div className="text-xs uppercase tracking-wider text-[#9cb0b3] mt-1">
+                Establ. Federal y La Paz
               </div>
             </div>
           </div>
         </div>
 
-        {/* Right Column Visual */}
+        {/* Right Column Visual — Original Tall Drone Glow Card with Real Drone Over Forest Photo */}
         <div className="lg:col-span-5 relative">
           <div className="relative rounded-2xl overflow-hidden border border-[#e6ff2a]/25 bg-[#0d3a41]/60 shadow-2xl shadow-black/80 aspect-[4/5] group">
-            <div className="absolute inset-0 bg-gradient-to-t from-[#08282d] via-transparent to-transparent z-10 opacity-70 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#08282d] via-transparent to-transparent z-10 opacity-75 pointer-events-none" />
 
             <img
-              src="/assets/drone.png"
-              alt="Dron de monitoreo de leñosas en monte nativo del Espinal"
-              className="w-full h-full object-cover object-center contrast-[1.08] saturate-[1.1] transition-transform duration-700 group-hover:scale-105"
+              src="/images/drone-sobre-monte.webp"
+              alt="Dron agrícola aplicando sobre vegetación leñosa en monte"
+              className="w-full h-full object-cover object-center contrast-[1.06] saturate-[1.1] transition-transform duration-700 group-hover:scale-105"
             />
 
+            {/* Top Floating Tech Badge */}
+            <div className="absolute top-5 left-5 z-20 bg-[#08282d]/85 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-[#e6ff2a]/30 text-[11px] font-['Martian_Mono'] uppercase text-[#e6ff2a]">
+              KING 100 · DJI MAVIC 3M · YOLO
+            </div>
+
             {/* Floating Glassmorphism Tag */}
-            <div className="absolute bottom-6 left-6 right-6 z-20 bg-[#08282d]/90 backdrop-blur-md p-4 rounded-xl border border-[#e6ff2a]/20 flex items-center justify-between">
+            <div className="absolute bottom-6 left-6 right-6 z-20 bg-[#08282d]/90 backdrop-blur-md p-4 rounded-xl border border-[#e6ff2a]/25 flex items-center justify-between">
               <div className="flex items-center gap-3">
-                <div className="w-3 h-3 rounded-full bg-[#e6ff2a] animate-ping" />
+                <div className="w-3 h-3 rounded-full bg-[#e6ff2a] animate-ping shrink-0" />
                 <div>
-                  <div className="font-['Barlow_Condensed'] font-bold text-sm uppercase text-[#f7f6f1]">
-                    Vachellia caven (Aromito)
+                  <div className="font-['Barlow_Condensed'] font-bold text-base uppercase text-[#f7f6f1]">
+                    <em>Vachellia caven</em> (Espinillo / Aromito)
                   </div>
-                  <div className="text-xs text-[#898a8e]">
-                    Mapeo de rebrote en potreros ganaderos
+                  <div className="text-xs text-[#9cb0b3]">
+                    Control focalizado sin compactación · Ley 10.284
                   </div>
                 </div>
               </div>
-              <TreePine className="w-6 h-6 text-[#e6ff2a]" />
+              <TreePine className="w-6 h-6 text-[#e6ff2a] shrink-0" />
             </div>
           </div>
         </div>
@@ -129,8 +142,11 @@ export default function Hero() {
 
       {/* Scroll indicator */}
       <div className="text-center pt-8 z-10 hidden md:block">
-        <a href="#problema" className="inline-flex flex-col items-center gap-1 text-[#898a8e] hover:text-[#e6ff2a] transition-colors">
-          <span className="text-xs uppercase tracking-widest font-mono">Ver problema productivo</span>
+        <a
+          href="#problema"
+          className="inline-flex flex-col items-center gap-1 text-[#9cb0b3] hover:text-[#e6ff2a] transition-colors"
+        >
+          <span className="text-xs uppercase tracking-widest font-mono">Ver problema y entrevistas</span>
           <ChevronDown className="w-5 h-5 animate-bounce text-[#e6ff2a]" />
         </a>
       </div>

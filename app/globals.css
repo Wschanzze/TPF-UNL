@@ -8,7 +8,7 @@
     --color-lime: #e6ff2a;
     --color-cyan: #2fd4ce;
     --color-white: #f7f6f1;
-    --color-gray: #898a8e;
+    --color-gray: #9cb0b3;
   }
 
   body {
@@ -24,33 +24,20 @@
 
 /* Background grid pattern */
 .bg-agtech-grid {
-  background-image: 
+  background-image:
     linear-gradient(rgba(230, 255, 42, 0.03) 1px, transparent 1px),
     linear-gradient(90deg, rgba(230, 255, 42, 0.03) 1px, transparent 1px);
   background-size: 60px 60px;
 }
 
 .bg-cyan-grid {
-  background-image: 
+  background-image:
     linear-gradient(rgba(47, 212, 206, 0.04) 1px, transparent 1px),
     linear-gradient(90deg, rgba(47, 212, 206, 0.04) 1px, transparent 1px);
   background-size: 40px 40px;
 }
 
 /* Animations */
-@keyframes waPulse {
-  0%, 100% {
-    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
-  }
-  50% {
-    box-shadow: 0 4px 30px rgba(37, 211, 102, 0.8), 0 0 15px rgba(37, 211, 102, 0.5);
-  }
-}
-
-.animate-wa-pulse {
-  animation: waPulse 2.5s infinite;
-}
-
 @keyframes glowPulse {
   0%, 100% { opacity: 0.6; transform: scale(1); }
   50% { opacity: 0.9; transform: scale(1.05); }
@@ -58,6 +45,54 @@
 
 .animate-glow {
   animation: glowPulse 4s ease-in-out infinite;
+}
+
+@keyframes yoloPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(230, 255, 42, 0.65);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(230, 255, 42, 0);
+    transform: scale(1.04);
+  }
+}
+
+.yolo-marker-box {
+  animation: yoloPulse 2.4s ease-in-out infinite;
+}
+
+/* Leaflet Dark AgTech Theme */
+.leaflet-container {
+  font-family: 'Barlow', sans-serif !important;
+  background-color: #08282d !important;
+  z-index: 10;
+}
+
+.leaflet-popup-content-wrapper {
+  background: #08282d !important;
+  color: #f7f6f1 !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(230, 255, 42, 0.35) !important;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.65) !important;
+}
+
+.leaflet-popup-tip {
+  background: #08282d !important;
+}
+
+.leaflet-popup-close-button {
+  color: #e6ff2a !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(8, 40, 45, 0.85) !important;
+  color: #9cb0b3 !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #e6ff2a !important;
 }
 
 /* Custom Scrollbar */
@@ -70,8 +105,16 @@
 ::-webkit-scrollbar-thumb {
   background: #0d3a41;
   border-radius: 4px;
-  border: 1px solid rgba(230, 255, 42, 0.1);
+  border: 1px solid rgba(230, 255, 42, 0.15);
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #e6ff2a;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

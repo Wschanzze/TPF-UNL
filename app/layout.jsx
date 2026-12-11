@@ -1,12 +1,10 @@
+import 'leaflet/dist/leaflet.css';
 import './globals.css';
 
 export const metadata = {
-  title: 'TFC UNL | Detección de Leñosas y Ley de Bosques con Drones e IA',
+  title: 'AeroMonte | TFC UNL · Monitoreo y Control de Renovales con Drones e IA',
   description:
-    'Del monte a la decisión: teledetección + IA + marco legal para el manejo ganadero en el Espinal entrerriano (Feliciano, Federal, La Paz). Trabajo Final de Carrera - Licenciatura en Administración Agraria (UNL).',
-  icons: {
-    icon: '/assets/logo.png',
-  },
+    'AeroMonte: monitoreo y control de renovales de espinillo (Vachellia caven) con drones, IA y cruce OTBN (Ley 10.284) en el norte de Entre Ríos (Federal y La Paz). Trabajo Final de Carrera — FCA UNL 2026.',
 };
 
 export default function RootLayout({ children }) {

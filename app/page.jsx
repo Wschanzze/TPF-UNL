@@ -1,17 +1,13 @@
 import Navbar from '../src/components/Navbar';
 import Hero from '../src/components/Hero';
 import ProblemSection from '../src/components/ProblemSection';
+import SatelliteMapSection from '../src/components/SatelliteMapSection';
 import Process from '../src/components/Process';
 import OtbnSimulator from '../src/components/OtbnSimulator';
-import TechStack from '../src/components/TechStack';
+import FinancialPlan from '../src/components/FinancialPlan';
 import LegalFramework from '../src/components/LegalFramework';
-import StudyArea from '../src/components/StudyArea';
-import Team from '../src/components/Team';
-import Press from '../src/components/Press';
 import Gallery from '../src/components/Gallery';
-import Contact from '../src/components/Contact';
 import Footer from '../src/components/Footer';
-import WhatsAppFab from '../src/components/WhatsAppFab';
 
 export default function Home() {
   return (
@@ -20,18 +16,14 @@ export default function Home() {
       <main>
         <Hero />
         <ProblemSection />
+        <SatelliteMapSection />
         <Process />
         <OtbnSimulator />
-        <TechStack />
+        <FinancialPlan />
         <LegalFramework />
-        <StudyArea />
-        <Team />
-        <Press />
         <Gallery />
-        <Contact />
       </main>
       <Footer />
-      <WhatsAppFab />
     </div>
   );
 }
